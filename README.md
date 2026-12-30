@@ -2,7 +2,7 @@
 
 Aplicação de consola em **C++17** para registar os pedidos dos clientes com **prazo, estado e valor**, guardados num ficheiro CSV. Mostra o que está em atraso e um resumo do que há para receber.
 
-## Exemplo (com `exemplo/pedidos_exemplo.csv`, a 27/12/2026)
+## Exemplo (com `pedidos_exemplo.csv`, a 27/12/2026)
 ```
 ID   Cliente          Serviço                  Prazo      Estado            Valor  Situação
 ------------------------------------------------------------------------------------------------
@@ -35,13 +35,13 @@ A vencer nos próximos 7 dias: 2
 
 ## Como o programa está feito
 ```
-src/
+(todos os ficheiros na raiz do repositório)
   pedido.hpp/.cpp       Data (com anos bissextos), valores em cêntimos, estados, validação e texto UTF-8
   repositorio.hpp/.cpp  ler e guardar o CSV
   gestor.hpp/.cpp       regras: adicionar, editar, remover, listar, pesquisar, resumo
   main.cpp              menu de consola
-tests/testes.cpp        72 testes, sem bibliotecas externas
-exemplo/                ficheiro de exemplo com dados fictícios
+  testes.cpp            72 testes, sem bibliotecas externas
+  pedidos_exemplo.csv   ficheiro de exemplo com dados fictícios
 ```
 Alguns cuidados:
 - **Dinheiro em cêntimos inteiros**, nunca em `float`, para não haver erros de arredondamento. Aceita `120`, `120,5`, `1.500` (mil e quinhentos), `1.234,50` e `99.90`.
@@ -57,9 +57,9 @@ Precisas de um compilador de C++17 (g++ ou clang++).
 ```bash
 make              # compila o programa
 ./gestor          # usa pedidos.csv na pasta atual
-./gestor exemplo/pedidos_exemplo.csv    # experimentar com dados de exemplo
+./gestor pedidos_exemplo.csv    # experimentar com dados de exemplo
 ```
-No Windows, com MinGW: `g++ -std=c++17 -O2 src/pedido.cpp src/repositorio.cpp src/gestor.cpp src/main.cpp -o gestor.exe`.
+No Windows, com MinGW: `g++ -std=c++17 -O2 pedido.cpp repositorio.cpp gestor.cpp main.cpp -o gestor.exe`.
 
 ## Testes
 ```bash
