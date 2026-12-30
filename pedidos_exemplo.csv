@@ -1,0 +1,7 @@
+id;cliente;descricao;prazo;estado;valor_centimos
+1;Ana Conceição;Pintura da sala;2026-12-20;pendente;25050
+2;Bruno Dias;"Canalização; casa de banho";2027-01-02;em_curso;8000
+3;Carla Matos;Reparação do telhado;2027-03-01;pendente;150000
+4;Diogo Faria;Montagem de cozinha;2026-12-10;concluido;98000
+5;Elisa Rocha;Instalação elétrica;2026-12-05;cancelado;60000
+6;Fábio Lopes;Limpeza de jardim;2026-12-30;em_curso;12000

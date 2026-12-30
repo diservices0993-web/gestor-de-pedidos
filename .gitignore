@@ -1,0 +1,8 @@
+gestor
+gestor.exe
+testes
+testes.exe
+testes_san
+*.o
+*.tmp
+pedidos.csv
